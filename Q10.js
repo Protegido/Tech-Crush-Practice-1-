@@ -1,7 +1,3 @@
-//BONUS: Write a function called summarizeStudent that accepts an array of student objects (each with name and 
-//grade). The function should return a new array of strings in this format:
-//'Amara graded 88 — Grade: B'
-// Use map() to loop the array and build each string. Call gradeScore(student.score) for the grade
 
 const students = [
     {name : "Habeeb", score : 66},
@@ -16,15 +12,15 @@ const students = [
 function gradeScore(score) {
      if (score >= 70 && score <= 100)
         return "A";
-    else if (score >= 60) 
+    else if (score >= 60 && score < 70) 
         return "B";
-    else if (score >= 50) 
+    else if (score >= 50  && score < 60) 
         return "C";
-    else if (score >= 45) 
+    else if (score >= 45 && score < 50) 
         return "D";
-    else if (score >= 40) 
+    else if (score >= 40 && score < 45) 
         return "E";
-    else if (score >= 0) 
+    else if (score >= 0 && score < 40) 
         return "F";
     else 
         return "Invalid";
