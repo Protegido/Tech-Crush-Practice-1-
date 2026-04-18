@@ -1,4 +1,3 @@
-
 const students = [
     {name : "Habeeb", score : 66},
     {name : "Bola", score : 46},
